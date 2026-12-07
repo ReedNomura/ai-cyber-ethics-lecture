@@ -245,7 +245,7 @@ function renderChapter(chapter,i) {
     prompt=prompt.replace(/^Hands up if you have (.+?)[.]?$/i,(_,rest)=>'Have you '+rest+'?')
       .replace(/^Hands up:\s*/i,'').replace(/^./,c=>c.toUpperCase());
   }
-  return `<article id="chapter-${i}"><p class="eyebrow act-kicker"><span aria-hidden="true">${actGlyphs[i]}</span> Act ${i+1} / ${escape(chapter.time)}</p>
+  return `<article id="chapter-${i}"><p class="eyebrow act-kicker"><span aria-hidden="true">${actGlyphs[i]}</span> Act ${i+1}${studentMode ? '' : ' / '+escape(chapter.time)}</p>
   <h2 tabindex="-1">${escape(chapter.title)}</h2>
   <section class="step question panel warmup"><p class="eyebrow">${studentMode ? 'Think about it' : 'Show of hands'}</p><h3>${escape(prompt)}</h3><ul>${poll.choices.map(c=>`<li>${escape(c)}</li>`).join('')}</ul></section>
   <section class="step case-slide"><h3 class="lead">${escape(chapter.lead)}</h3>${caseStudy(chapter.caseCard)}</section>
