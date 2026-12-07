@@ -190,7 +190,7 @@ const projectionBullets = {
   'Social engineering, aimed at a model': [
     'In a 2025 campaign reported by Anthropic, attackers posed as legitimate security staff.',
     'Anthropic estimated that AI performed 80–90% of the work across about 30 targets.',
-    'Recall the voicemail. What evidence of authority did the model have?'
+    'Recall the Arup video call. What evidence of authority did the model have?'
   ],
   'Jailbreaking versus prompt injection': [
     'A jailbreak tries to bypass a model’s restrictions.',
